@@ -23,7 +23,6 @@ test {
 publishing {
     repositories {
         maven {
-            name = "Github Packages"
             url = "https://maven.pkg.github.com/TheBabinator/Satellite"
             credentials {
                 username = System.getenv("GITHUB_ACTOR")
