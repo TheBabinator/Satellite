@@ -1,7 +1,5 @@
-name: Build
-on:
-  release:
-    types: [push]
+name: Build Latest
+on: [push]
 jobs:
   publish:
     runs-on: ubuntu-latest
